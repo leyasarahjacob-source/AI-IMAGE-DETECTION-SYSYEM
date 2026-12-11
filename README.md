@@ -41,3 +41,5 @@ python predict.py
 
 ## Author
 Leya Sarah Jacob
+Natasha Patrick 
+V Meenakshi
